@@ -1211,14 +1211,17 @@ body, h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6, button, input, selec
 @media (max-width: 768px) { .camp-photos img { height: 150px; } }
 
 /* numbers */
-.numbers { display: flex; flex-wrap: wrap; background: #222; color: #fff; }
-.numbers .num { flex: 1 1 25%; padding: 26px 12px 22px; text-align: center; border-left: 1px solid #444; }
+.numbers-band { background: #222; color: #fff; padding: 0; }
+.numbers { display: flex; flex-wrap: wrap; max-width: 1170px; margin: 0 auto; }
+.numbers .num { box-sizing: border-box; flex: 0 0 25%; min-width: 0; padding: 54px 10px 46px; text-align: center; border-left: 1px solid #444; }
 .numbers .num:first-child { border-left: 0; }
-.numbers .num b { display: block; font: 700 44px/1 'Atkinson Hyperlegible Mono', Consolas, monospace; }
-.numbers .num span { display: block; margin-top: 10px; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: #ccc; }
+.numbers .num b { display: block; font: 700 84px/1 'Atkinson Hyperlegible Next', Arial, sans-serif; letter-spacing: -0.02em; }
+.numbers .num span { display: block; margin-top: 14px; font-size: 18px; color: #ddd; }
+@media (max-width: 992px) { .numbers .num b { font-size: 60px; } }
 @media (max-width: 768px) {
-    .numbers .num { flex-basis: 50%; border-left: 0; border-top: 1px solid #444; }
+    .numbers .num { flex-basis: 50%; padding: 34px 8px 30px; border-left: 0; border-top: 1px solid #444; }
     .numbers .num:nth-child(-n+2) { border-top: 0; }
     .numbers .num:nth-child(even) { border-left: 1px solid #444; }
-    .numbers .num b { font-size: 34px; }
+    .numbers .num b { font-size: 48px; }
+    .numbers .num span { font-size: 15px; }
 }
