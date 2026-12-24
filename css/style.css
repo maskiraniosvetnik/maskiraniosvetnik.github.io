@@ -1,7 +1,45 @@
-/* ========================================
-   Vlastimir Krstonošić - Portfolio Styles
-   2015 Era Web Design - Bootstrap 3 Inspired
-   ======================================== */
+/* fonts */
+@font-face { font-family: 'Atkinson Hyperlegible Mono'; font-style: normal; font-weight: 200 800; font-display: swap; src: url('../fonts/AtkinsonHyperlegibleMono-var-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7,
+                 U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF,
+                 U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB,
+                 U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Atkinson Hyperlegible Mono'; font-style: normal; font-weight: 200 800; font-display: swap; src: url('../fonts/AtkinsonHyperlegibleMono-var.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,
+                 U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F,
+                 U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+                 U+FEFF, U+FFFD; }
+@font-face { font-family: 'Atkinson Hyperlegible Next'; font-style: normal; font-weight: 400; font-display: swap; src: url('../fonts/AtkinsonHyperlegibleNext-400-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7,
+                 U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF,
+                 U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB,
+                 U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Atkinson Hyperlegible Next'; font-style: normal; font-weight: 400; font-display: swap; src: url('../fonts/AtkinsonHyperlegibleNext-400.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,
+                 U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F,
+                 U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+                 U+FEFF, U+FFFD; }
+@font-face { font-family: 'Atkinson Hyperlegible Next'; font-style: italic; font-weight: 400; font-display: swap; src: url('../fonts/AtkinsonHyperlegibleNext-400-italic-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7,
+                 U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF,
+                 U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB,
+                 U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Atkinson Hyperlegible Next'; font-style: italic; font-weight: 400; font-display: swap; src: url('../fonts/AtkinsonHyperlegibleNext-400-italic.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,
+                 U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F,
+                 U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+                 U+FEFF, U+FFFD; }
+@font-face { font-family: 'Atkinson Hyperlegible Next'; font-style: normal; font-weight: 500; font-display: swap; src: url('../fonts/AtkinsonHyperlegibleNext-500-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7,
+                 U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF,
+                 U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB,
+                 U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Atkinson Hyperlegible Next'; font-style: normal; font-weight: 500; font-display: swap; src: url('../fonts/AtkinsonHyperlegibleNext-500.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,
+                 U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F,
+                 U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+                 U+FEFF, U+FFFD; }
+@font-face { font-family: 'Atkinson Hyperlegible Next'; font-style: normal; font-weight: 700; font-display: swap; src: url('../fonts/AtkinsonHyperlegibleNext-700-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7,
+                 U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF,
+                 U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB,
+                 U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Atkinson Hyperlegible Next'; font-style: normal; font-weight: 700; font-display: swap; src: url('../fonts/AtkinsonHyperlegibleNext-700.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,
+                 U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F,
+                 U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+                 U+FEFF, U+FFFD; }
+
 
 /* ===== RESET & BASE STYLES ===== */
 *, *::before, *::after {
@@ -1062,3 +1100,105 @@ a:focus {
 .plain-table th {
     background: #f8f9fa;
 }
+
+/* ===== ARCHIVE LOOK ===== */
+body { background-color: #fbfbfd; color: #2c2c2c; }
+a { color: #4b64ff; }
+a:hover, a:focus { color: #4b64ff; text-decoration: underline; }
+
+.navbar { background-color: #222; border: 0; box-shadow: none; margin-bottom: 0; }
+.navbar-container { max-width: none; padding: 0 10px; }
+.navbar-container .logo { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 15px; letter-spacing: .2em; text-transform: uppercase; color: #fff; }
+.navbar-container .logo span { color: #fff; }
+.navbar-container .nav-links > li > a { color: #999; font-weight: 400; font-size: 13px; text-transform: uppercase; }
+.navbar-container .nav-links > li > a:hover,
+.navbar-container .nav-links > li > a:focus { color: #fff; background-color: transparent; }
+.navbar-container .nav-links > li.active > a,
+.navbar-container .nav-links > li > a.active { color: #fff; font-weight: 400; }
+.menu-toggle { color: #999; }
+
+.subnav { background: #333; text-align: center; padding: 8px 10px; }
+.subnav a { display: inline-block; margin: 0 16px; color: #aaa; font-size: 11px; text-transform: uppercase; }
+.subnav a:hover { color: #fff; text-decoration: none; }
+
+.hero { background: #666; border-bottom: 0; margin-top: 0; padding: 32px 0 38px; color: #fff; }
+.hero h1 { color: #fff; font-weight: 300; font-size: 40px; margin-bottom: 12px; }
+.hero-subtitle { color: #eee; }
+.hero-description { color: #ddd; }
+.hero .btn { background: #fff; border-color: #fff; color: #2c2c2c; }
+.hero .btn:hover { background: #eee; border-color: #eee; color: #2c2c2c; text-decoration: none; }
+.hero .btn-outline { background: transparent; color: #fff; border-color: #fff; }
+.hero .btn-outline:hover { background: #fff; color: #2c2c2c; }
+
+.btn { background: #194880; border-color: #194880; color: #fff; border-radius: 3px; }
+.btn:hover, .btn:focus { background: #123560; border-color: #123560; color: #fff; text-decoration: none; }
+.btn-outline { background: transparent; color: #194880; border-color: #194880; }
+.btn-outline:hover, .btn-outline:focus { background: #194880; color: #fff; }
+
+.section { padding: 20px 0 0; background: transparent; }
+.section:last-of-type { padding-bottom: 30px; }
+.section-bg-alt { background: transparent; border: 0; }
+.section > .container { background: #fff; box-shadow: 1px 1px 2px #ccc; padding: 30px 40px; }
+.section-header h2 { font-weight: 300; font-size: 26px; color: #2c2c2c; }
+.section-header h2::after, .section-header h2::before { display: none; }
+
+.card { border: 0; border-left: 1px solid #999; border-radius: 0; box-shadow: none; padding: 6px 25px; }
+.card:hover { box-shadow: none; }
+.row > [class*="col-"]:first-child > .card { border-left: 0; }
+.card h3 { font-weight: 400; font-size: 20px; }
+
+.project-card { background: #666; border: 0; border-radius: 4px; box-shadow: 1px 1px 2px #999; padding: 6px; }
+.project-card:hover { box-shadow: 1px 1px 4px #666; }
+.project-image { border-radius: 8px; overflow: hidden; }
+.project-content { padding: 12px 4px 6px; color: #eee; }
+.project-content h3, .project-content h4 { color: #fff; font-weight: 700; }
+.project-content p, .project-content li, .project-content td { color: #eee; }
+.project-content a, .project-card .btn-link { color: #fff; text-decoration: underline; }
+.project-tag { background: transparent; border: 1px solid #999; color: #ddd; border-radius: 2px; }
+
+.skill-item { background: #eee; border: 1px solid #ccc; color: #2c2c2c; border-radius: 2px; }
+.timeline::before { background: #ccc; }
+.timeline-dot { background: #333; border-color: #fff; }
+.timeline-date { color: #666; }
+.contact-card { border: 1px solid #ddd; border-radius: 0; box-shadow: none; }
+.contact-icon { color: #333; }
+.error-code { color: #2c2c2c; }
+
+.footer { background: #222; padding: 28px 0 18px; }
+.footer-content .logo { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 15px; letter-spacing: .2em; text-transform: uppercase; }
+.footer-content > p { color: #999; margin-bottom: 16px; }
+.social-link { color: #999; }
+.social-link:hover { color: #fff; }
+.copyright { color: #777; font-size: 11px; }
+
+@media (max-width: 768px) {
+    .subnav { display: none; }
+    .navbar-container .nav-links { background: #333; border: 0; box-shadow: none; }
+    .navbar-container .nav-links > li > a { color: #ccc; }
+    .section > .container { padding: 20px 15px; }
+    .card { border-left: 0; border-top: 1px solid #ddd; padding: 16px 5px; }
+    .row > [class*="col-"]:first-child > .card { border-top: 0; }
+    .hero h1 { font-size: 30px; }
+}
+
+/* tweaks */
+body, h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6, button, input, select, textarea { font-family: 'Atkinson Hyperlegible Next', "Helvetica Neue", Helvetica, Arial, sans-serif; }
+.navbar-container .logo, .footer-content .logo { font-family: 'Atkinson Hyperlegible Next', "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: .16em; }
+.hero h1, .section-header h2 { font-weight: 400; }
+.project-image { display: block; height: 170px !important; padding: 0; }
+.project-image img { width: 100%; height: 100% !important; object-fit: cover; object-position: top; display: block; }
+.project-card .btn-link { border: 0; padding: 0; background: none; }
+.section > .container > .card { border-left: 0; padding-left: 0; padding-right: 0; }
+.card.contact-card,
+.row > [class*="col-"]:first-child > .card.contact-card { border: 1px solid #ddd; padding: 20px 15px; }
+.timeline-dot { border-color: #333; }
+.footer .social-link { background: #333; }
+.footer .social-link:hover { background: #444; }
+@media (max-width: 768px) {
+    .card.contact-card, .row > [class*="col-"]:first-child > .card.contact-card { border: 1px solid #ddd; }
+}
+
+/* mono */
+.navbar-container .logo, .footer-content .logo, .subnav a, .skill-item, .project-tag, .timeline-date, .error-code, .copyright,
+.plain-table td:last-child, code, pre, kbd { font-family: 'Atkinson Hyperlegible Mono', Consolas, "Courier New", monospace; }
+.navbar-container .logo, .footer-content .logo { letter-spacing: .08em; }

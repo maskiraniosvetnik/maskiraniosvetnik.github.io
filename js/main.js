@@ -1,6 +1,5 @@
 /**
  * Vlastimir Krstonošić - Portfolio JavaScript
- * 2015 Era Web Development Style
  * Pure ES5 JavaScript, jQuery-friendly
  */
 
