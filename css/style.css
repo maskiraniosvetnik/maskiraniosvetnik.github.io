@@ -1257,3 +1257,15 @@ body, h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6, button, input, selec
     .exp-facts div:nth-child(3) { border-left: 0; }
     .exp-facts div:nth-child(n+3) { border-top: 1px solid #bdbdc4; }
 }
+
+/* equal height cards */
+@media (min-width: 768px) {
+    .eq-cards { display: flex; flex-wrap: wrap; }
+    .eq-cards::before, .eq-cards::after { display: none; }
+    .eq-cards > [class*="col-"] { display: flex; float: none; }
+    .eq-cards .project-card { display: flex; flex-direction: column; width: 100%; }
+    .eq-cards .project-content { display: flex; flex-direction: column; flex: 1 1 auto; }
+    .eq-cards .project-content > .mt-md:last-child { margin-top: auto; padding-top: 16px; }
+}
+.eq-cards .project-image { height: 190px !important; overflow: hidden; flex: none; }
+.eq-cards .project-image img { width: 100% !important; height: 100% !important; object-fit: cover; }
