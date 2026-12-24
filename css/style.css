@@ -1202,3 +1202,10 @@ body, h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6, button, input, selec
 .navbar-container .logo, .footer-content .logo, .subnav a, .skill-item, .project-tag, .timeline-date, .error-code, .copyright,
 .plain-table td:last-child, code, pre, kbd { font-family: 'Atkinson Hyperlegible Mono', Consolas, "Courier New", monospace; }
 .navbar-container .logo, .footer-content .logo { letter-spacing: .08em; }
+
+/* camp photos */
+.camp-photos { margin-top: 12px; }
+.camp-photos a { display: inline-block; margin: 0 8px 8px 0; vertical-align: top; }
+.camp-photos img { display: block; height: 210px; width: auto; border: 1px solid #ddd; }
+.timeline-description p { margin-bottom: 8px; }
+@media (max-width: 768px) { .camp-photos img { height: 150px; } }
