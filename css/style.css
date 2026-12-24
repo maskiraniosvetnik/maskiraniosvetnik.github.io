@@ -1227,31 +1227,33 @@ body, h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6, button, input, selec
 }
 
 /* wide experience card */
-.exp-wide { padding: 28px 30px 30px; font-size: 16px; line-height: 1.6; }
-.exp-wide p, .exp-wide li { font-size: 16px; line-height: 1.6; color: #f2f2f2; }
-.exp-wide, .exp-wide h3, .exp-wide strong, .exp-facts b { color: #fff; }
-.exp-wide h3 { font-size: 26px; margin: 0 0 4px; }
-.exp-wide h4 { font-size: 18px; margin: 22px 0 8px; padding-bottom: 6px; border-bottom: 1px solid #888; color: #fff; }
-.exp-wide ul { margin: 0 0 0 20px; padding: 0; }
-.exp-wide li { margin-bottom: 6px; }
-.exp-wide a { color: #fff; text-decoration: underline; }
-.exp-meta { font-family: 'Atkinson Hyperlegible Mono', Consolas, monospace; font-size: 14px !important; color: #ddd; margin-bottom: 12px; }
-.exp-head { display: flex; gap: 28px; align-items: flex-start; }
-.exp-shot { flex: 0 0 38%; display: block; }
-.exp-shot img { display: block; width: 100%; height: auto; border: 1px solid #888; }
-.exp-intro { flex: 1 1 0; min-width: 0; }
-.exp-facts { display: flex; flex-wrap: wrap; margin-top: 16px; border: 1px solid #888; }
-.exp-facts div { box-sizing: border-box; flex: 1 1 25%; padding: 12px 8px; text-align: center; border-left: 1px solid #888; }
+.exp-wide { padding: 32px 34px 34px; background: #ebebee; border: 1px solid #d3d3d8; color: #222; font-size: 18px; line-height: 1.65; }
+.exp-wide p, .exp-wide li { font-size: 18px; line-height: 1.65; color: #2a2a2a; }
+.exp-wide h3 { font-size: 30px; margin: 0 0 4px; color: #111; }
+.exp-wide strong { color: #111; }
+.exp-wide h4 { font-size: 21px; margin: 26px 0 10px; padding-bottom: 6px; border-bottom: 1px solid #bdbdc4; color: #111; }
+.exp-wide ul { margin: 0 0 0 22px; padding: 0; }
+.exp-wide li { margin-bottom: 8px; }
+.exp-wide a { color: #2f45c5; text-decoration: underline; }
+.exp-wide a.btn { color: #fff; text-decoration: none; }
+.exp-wide .project-tag { color: #333; border-color: #9a9aa2; background: #f6f6f8; }
+.exp-meta { font-family: 'Atkinson Hyperlegible Mono', Consolas, monospace; font-size: 15px !important; color: #555 !important; margin-bottom: 14px; }
+.exp-head { display: block; }
+.exp-shot { display: block; max-width: 640px; margin: 0 auto 26px; }
+.exp-shot img { display: block; width: 100%; height: auto; border: 1px solid #bdbdc4; }
+.exp-facts { display: flex; flex-wrap: wrap; margin-top: 18px; border: 1px solid #bdbdc4; background: #f6f6f8; }
+.exp-facts div { box-sizing: border-box; flex: 1 1 25%; padding: 14px 8px; text-align: center; border-left: 1px solid #bdbdc4; }
 .exp-facts div:first-child { border-left: 0; }
-.exp-facts b { display: block; font-size: 30px; line-height: 1.1; }
-.exp-facts span { display: block; font-size: 13px; color: #ddd; }
-.exp-cols { display: flex; gap: 34px; margin-bottom: 20px; }
+.exp-facts b { display: block; font-size: 36px; line-height: 1.1; color: #111; }
+.exp-facts span { display: block; font-size: 15px; color: #555; }
+.exp-cols { display: flex; gap: 38px; margin-bottom: 22px; }
 .exp-cols > div { flex: 1 1 0; min-width: 0; }
 @media (max-width: 992px) {
-    .exp-head, .exp-cols { display: block; }
-    .exp-shot { margin-bottom: 18px; }
+    .exp-cols { display: block; }
     .exp-wide { padding: 20px 18px 22px; }
+    .exp-wide, .exp-wide p, .exp-wide li { font-size: 17px; }
+    .exp-wide h3 { font-size: 26px; }
     .exp-facts div { flex-basis: 50%; }
     .exp-facts div:nth-child(3) { border-left: 0; }
-    .exp-facts div:nth-child(n+3) { border-top: 1px solid #888; }
+    .exp-facts div:nth-child(n+3) { border-top: 1px solid #bdbdc4; }
 }
