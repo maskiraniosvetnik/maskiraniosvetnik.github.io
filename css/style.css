@@ -1209,3 +1209,16 @@ body, h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6, button, input, selec
 .camp-photos img { display: block; height: 210px; width: auto; border: 1px solid #ddd; }
 .timeline-description p { margin-bottom: 8px; }
 @media (max-width: 768px) { .camp-photos img { height: 150px; } }
+
+/* numbers */
+.numbers { display: flex; flex-wrap: wrap; background: #222; color: #fff; }
+.numbers .num { flex: 1 1 25%; padding: 26px 12px 22px; text-align: center; border-left: 1px solid #444; }
+.numbers .num:first-child { border-left: 0; }
+.numbers .num b { display: block; font: 700 44px/1 'Atkinson Hyperlegible Mono', Consolas, monospace; }
+.numbers .num span { display: block; margin-top: 10px; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: #ccc; }
+@media (max-width: 768px) {
+    .numbers .num { flex-basis: 50%; border-left: 0; border-top: 1px solid #444; }
+    .numbers .num:nth-child(-n+2) { border-top: 0; }
+    .numbers .num:nth-child(even) { border-left: 1px solid #444; }
+    .numbers .num b { font-size: 34px; }
+}
